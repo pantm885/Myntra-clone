@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="src/output.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <nav
+        class="h-[80px] flex items-center justify-between md:space-x-5 text-[14px] px-15 shadow-md"
+      >
+        <div class="flex items-center flex-0 min-w-[59px] md:w-[59px]">
+          <a href="index.html">
+            <img src="images/myntra_logo.webp" alt="myntra_logo" />
+          </a>
+        </div>
+
+        <div
+          class="hidden lg:flex items-center md:space-x-0 space-x-1 font-bold"
+        >
+          <div class="hover:border-b-3 hover:border-red-500 px-4 h-[48px] mt-7">
+            <a href="#">MEN</a>
+          </div>
+          <div
+            class="hover:border-b-3 hover:border-pink-500 px-4 h-[48px] mt-7"
+          >
+            <a href="#">WOMEN</a>
+          </div>
+          <div
+            class="hover:border-b-3 hover:border-orange-500 px-4 h-[48px] mt-7"
+          >
+            <a href="#">KIDS</a>
+          </div>
+          <div
+            class="hover:border-b-3 hover:border-yellow-500 px-4 h-[48px] mt-7"
+          >
+            <a href="#">HOME</a>
+          </div>
+          <div
+            class="hover:border-b-3 hover:border-green-500 px-4 h-[48px] mt-7"
+          >
+            <a href="#">BEAUTY</a>
+          </div>
+          <div
+            class="hover:border-b-3 hover:border-green-500 px-4 h-[48px] mt-7"
+          >
+            <a href="#">GENZ</a>
+          </div>
+          <div class="hover:border-b-3 hover:border-red-500 px-4 h-[48px] mt-7">
+            <a href="#">STUDIO</a>
+          </div>
+        </div>
+        <div
+          class="hidden sm:flex items-center overflow-hidden h-[25px] flex-1 md:max-w-[500px] px-3 py-5"
+        >
+          <i
+            class="bg-gray-100 px-3 py-5 mt-1 box-border fa-solid fa-magnifying-glass"
+          ></i>
+          <input
+            type="text"
+            placeholder=" Search for Products, brands and more"
+            class="bg-gray-100 outline-none text-[14px] px-3 py-5 w-full"
+          />
+        </div>
+        <div class="flex items-center md:space-x-3 sm:space-x-0">
+          <div class="hover:border-b-3 hover:border-red-500 px-3 h-[48px]mt-5">
+            <a href="#">
+              <i class="text-xl ml-2 fa-solid fa-user"></i>
+              <p class="text-[14px]">Profile</p>
+            </a>
+          </div>
+          <div class="px-3">
+            <a href="#">
+              <i class="text-xl ml-3 fa-solid fa-heart"></i>
+              <p class="text-[14px]">Wishlist</p>
+            </a>
+          </div>
+          <div class="px-3">
+            <a href="index2.html">
+              <i class="text-xl relative fa-solid fa-bag-shopping"
+                ><button
+                  id="bagBtn"
+                  class="hidden text-[9px] absolute bg-red-400 rounded-full px-[6px] py-1 left-[16px] bottom-[6px] text-white font-bold"
+                >
+                  0
+                </button></i
+              >
+
+              <p class="text-[14px]">Bag</p>
+            </a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <div class="w-[90%] m-auto mt-20 mb-10">
+          <div
+            class="flex justify-center flex-wrap gap-12"
+            id="itemContainer"
+          ></div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="bg-gray-100 p-4">
+        <div class="flex flex-wrap w-[80%] m-auto">
+          <div class="w-full md:w-[219px] space-y-1 mt-5">
+            <p class="mb-6 text-[12px] font-bold">ONLINE SHOPPING</p>
+            <p class="text-[15px] text-gray-500">Men</p>
+            <p class="text-[15px] text-gray-500">Women</p>
+            <p class="text-[15px] text-gray-500">Kids</p>
+            <p class="text-[15px] text-gray-500">Home</p>
+            <p class="text-[15px] text-gray-500">Beauty</p>
+            <p class="text-[15px] text-gray-500">Genz</p>
+            <p class="text-[15px] text-gray-500">Gift Cards</p>
+            <p class="text-[15px] text-gray-500 mb-5">Myntra Insider</p>
+
+            <p class="mb-5 text-[12px] font-bold">USEFUL LINKS</p>
+            <p class="text-[15px] text-gray-500">Blog</p>
+            <p class="text-[15px] text-gray-500">Carrers</p>
+            <p class="text-[15px] text-gray-500">Site Map</p>
+            <p class="text-[15px] text-gray-500">Corporate information</p>
+            <p class="text-[15px] text-gray-500">Whitehat</p>
+            <p class="text-[15px] text-gray-500">Cleartip</p>
+            <p class="text-[15px] text-gray-500">Myntra Global</p>
+          </div>
+          <div class="w-full md:w-[219px] space-y-1 mt-5">
+            <p class="mb-6 text-[12px] font-bold">CUSTOMER POLICIES</p>
+            <p class="text-[15px] text-gray-500">Contact Us</p>
+            <p class="text-[15px] text-gray-500">FAQ</p>
+            <p class="text-[15px] text-gray-500">T&C</p>
+            <p class="text-[15px] text-gray-500">Term of Use</p>
+            <p class="text-[15px] text-gray-500">Track Orders</p>
+            <p class="text-[15px] text-gray-500">Shipping</p>
+            <p class="text-[15px] text-gray-500">Cancellation</p>
+            <p class="text-[15px] text-gray-500">Returns</p>
+            <p class="text-[15px] text-gray-500">Privacy Policy</p>
+            <p class="text-[15px] text-gray-500">Grievance Redressal</p>
+          </div>
+          <div class="w-full md:w-[380px] space-y-1 mt-5">
+            <p class="mb-6 text-[12px] font-bold">
+              EXPERIENCE MYNTRA APP ON MOBILE
+            </p>
+            <div class="flex w-[100px] md:max-w-[150px] gap-2">
+              <img src="images/myntra google play.png" alt="" />
+              <img src="images/myntra app store.png" alt="" />
+            </div>
+            <p class="mb-5 mt-6 text-[12px] font-bold">KEEP IN TOUCH</p>
+            <div class="flex w-[150px] gap-2 space-x-2">
+              <img class="w-[25px] h-[20px]" src="images/f.png" alt="" />
+              <img class="w-[25px] h-[20px]" src="images/twitter.png" alt="" />
+              <img class="w-[25px] h-[20px]" src="images/youtube.png" alt="" />
+              <img class="w-[25px] h-[20px]" src="images/insta.png" alt="" />
+            </div>
+          </div>
+          <div>
+            <div class="w-[260px] flex space-x-1 mt-5">
+              <img class="w-[48px] h-[45px]" src="images/original.png" alt="" />
+              <p>
+                <span class="text-[16px] font-bold">100% ORIGINAL </span
+                ><span class="w-[250px] text-[15px] text-gray-500"
+                  >guarantee for all products at myntra.com</span
+                >
+              </p>
+            </div>
+            <div class="w-[230px] flex space-x-1 mt-6">
+              <img class="w-[48px] h-[50px] mt-1" src="images/14.png" alt="" />
+              <p>
+                <span class="text-[16px] font-bold">Return within 14days </span
+                ><span class="w-[250px] text-[15px] text-gray-500"
+                  >of receiving your order</span
+                >
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="index.js"></script>
+  </body>
+</html>
